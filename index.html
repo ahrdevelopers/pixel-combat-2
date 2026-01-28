@@ -1,0 +1,61 @@
+<!-- 1763115581207 -->
+
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <script src="./patch/_cloner-v3-35.js"></script>
+<script src="./patch/_cloner-monitor-v1-8.js?/web=geometrygames/pixel-combat-2/"></script>
+<script src="./patch/web/_cloner.js"></script>
+
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Pixel Combat 2 Unblocked - ubg235 GC</title>
+    <meta name="description" content="Pixel Combat 2, Pixel Combat 2 Unblocked">
+    <meta property="og:image" content="pixel-combat-2.png" />
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <script src="TemplateData/UnityProgress.js"></script>
+    <script src="UnityLoader.js"></script>
+    <script>
+        var gameInstance = UnityLoader.instantiate(
+            "gameContainer",
+            "build.json",
+            {
+                onProgress: UnityProgress,Module:{
+                    onRuntimeInitialized: function() {
+                        UnityProgress(gameInstance, "complete")
+                    }
+                }
+        });
+
+        function fixGameView() {
+            const gameView= document.getElementById("gameView");
+            if (gameView.clientHeight> gameView.clientWidth) {
+                gameView.style.height= Math.floor(gameView.clientWidth)+ "px";
+            }
+        }
+        window.op3n= function() {
+            console.log("op3n", arguments);
+        }
+    </script>
+
+    <style>
+        body {
+            margin: 0px;
+            padding:0px;
+        }
+    </style>
+</head>
+<body style="overflow:hidden; margin:0; padding:0;" onload="fixGameView()">
+    <div id="gameView" class="webgl-content" style="position: absolute; width: 100%; height: 100%; margin: 0px; padding:0px;">
+        <div id="gameContainer" style="width: 100%; height: 100%; margin: 0px; padding:0px;"></div>
+        <!--<div class="footer">
+            <div class="webgl-logo"></div>
+            <div class="fullscreen" onclick="gameInstance.SetFullscreen(1)"></div>
+            <div class="title">Pixel Combat 2</div>
+        </div>-->
+    </div>
+  <!-- <script src="./patch/null.js?js/analytics_ubg_v1_4.js"></script>
+  <script src="js/ubg235_client_v1_1.js"></script> -->
+</body>
+</html>
